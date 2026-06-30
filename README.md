@@ -61,7 +61,6 @@ A comprehensive dashboard providing detailed insights on
 ## Live Dashboard Link
 
 [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTBiNTg3OGItOGZkYi00MmFlLWFlNmQtMGFkZDBiYWMwZGQ0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
-## Video Presentation Link
 
 
 
